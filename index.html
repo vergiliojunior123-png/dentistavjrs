@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NOME DA CLÍNICA | Clínica Odontológica</title>
+  <title>Drª Maria da Conceição | Clínica Odontológica</title>
   <style>
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -52,6 +52,10 @@
     .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:16px}
     .galleryItem{min-height:260px;border-radius:28px;background:linear-gradient(135deg,rgba(15,118,110,.78),rgba(20,184,166,.55)),repeating-linear-gradient(45deg,rgba(255,255,255,.12) 0 12px,transparent 12px 24px);display:grid;place-items:center;color:#fff;text-align:center;padding:18px;font-weight:800}
     .galleryItem.big{min-height:536px;grid-row:span 2}
+    .reviewGallery{grid-template-columns:repeat(2,1fr)}
+    .reviewCard{background:#fff;min-height:auto;border:1px solid #e2e8f0;display:flex;align-items:center;justify-content:center;padding:14px}
+    .reviewCard img{width:100%;height:auto;object-fit:contain;border-radius:18px;display:block}
+
     .testimonial{background:#fff;border:1px solid #e2e8f0;border-radius:34px;padding:40px;text-align:center;max-width:880px;margin:auto;box-shadow:0 20px 60px rgba(15,23,42,.10)}
     .stars{color:#f59e0b;font-size:22px;letter-spacing:3px;margin-bottom:14px}
     blockquote{margin:0;font-size:clamp(24px,4vw,38px);line-height:1.25;color:#082f2d;font-weight:900}
@@ -72,16 +76,16 @@
 <body>
   <div class="topbar">
     <div class="container">
-      <span>📍 ENDEREÇO DA CLÍNICA AQUI</span>
-      <span>☎ TELEFONE AQUI • ✉ E-MAIL AQUI</span>
+      <span>📍 Av. Celso Malcher, 259 - Terra Firme, Belém - PA, 66070-780 e Av. João Paulo II, 3192 - Castanheira, Belém - PA, 66095-470</span>
+      <span>☎ 91 98197-4741 • ✉ dentistasilva88@gmail.com</span>
     </div>
   </div>
 
   <header class="nav">
     <div class="container navContent">
-      <a class="brand" href="#"><span class="logo">🦷</span><span>NOME DA CLÍNICA</span></a>
+      <a class="brand" href="#"><span class="logo">🦷</span><span>Drª.MARIA DA CONCEIÇÃO</span></a>
       <nav class="links"><a href="#tratamentos">Tratamentos</a><a href="#sobre">Sobre</a><a href="#estrutura">Estrutura</a><a href="#contato">Contato</a></nav>
-      <a class="btn btnPrimary" href="https://wa.me/SEUNUMEROAQUI?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Agendar avaliação</a>
+      <a class="btn btnPrimary" href="https://wa.me/5591981974741?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Agendar avaliação</a>
     </div>
   </header>
 
@@ -93,13 +97,13 @@
           <h1>Cuide do seu sorriso com conforto, segurança e tecnologia.</h1>
           <p class="heroText">Uma clínica odontológica completa para quem busca atendimento acolhedor, tratamentos modernos e uma experiência mais tranquila em cada consulta.</p>
           <div class="actions">
-            <a class="btn btnPrimary" href="https://wa.me/SEUNUMEROAQUI?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Agendar pelo WhatsApp</a>
+            <a class="btn btnPrimary" href="https://wa.me/5591981974741?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Agendar pelo WhatsApp</a>
             <a class="btn btnOutline" href="#tratamentos">Conhecer tratamentos</a>
           </div>
           <div class="trust"><span>✔ Profissionais qualificados</span><span>✔ Ambiente acolhedor</span><span>✔ Tratamentos personalizados</span></div>
         </div>
         <div class="heroCard">
-          <div class="placeholder"><div><strong>FOTO PRINCIPAL AQUI</strong><span>Substitua por imagem da dentista, equipe ou clínica.</span></div></div>
+          <div class="placeholder"><div><strong><img src="images/dentista.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></strong><span></span></div></div>
           <div class="float top">⭐ AVALIAÇÃO AQUI</div>
           <div class="float bottom">📅 Agendamento facilitado</div>
         </div>
@@ -122,7 +126,7 @@
 
     <section id="sobre" class="section soft">
       <div class="container aboutGrid">
-        <div class="aboutPhoto reveal"><div><strong>FOTO DA DENTISTA/EQUIPE AQUI</strong><p>Substitua esta área por uma imagem real.</p></div></div>
+        <div class="aboutPhoto reveal"><div><strong><img src="images/Doutora.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></strong><p></p></div></div>
         <div class="reveal">
           <div class="label">Sobre a clínica</div>
           <h2>Atendimento humanizado do primeiro contato ao fim do tratamento.</h2>
@@ -151,32 +155,42 @@
     <section id="estrutura" class="section soft">
       <div class="container">
         <div class="head reveal"><div class="label">Estrutura</div><h2>Espaço preparado para receber pacientes com conforto.</h2><p class="lead">Adicione fotos reais da clínica para aumentar a confiança.</p></div>
-        <div class="gallery">
-          <div class="galleryItem big reveal">FOTO GRANDE DA RECEPÇÃO/CONSULTÓRIO</div>
-          <div class="galleryItem reveal">FOTO 2</div>
-          <div class="galleryItem reveal">FOTO 3</div>
-          <div class="galleryItem reveal">FOTO 4</div>
-          <div class="galleryItem reveal">FOTO 5</div>
+        <div class="gallery reviewGallery">
+          <div class="galleryItem big reveal"><img src="images/joaopaulo.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></div>
+          <div class="galleryItem reveal"><img src="images/Clinica de longe.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></div>
+          <div class="galleryItem reveal"><img src="images/Clinica.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></div>
+          <div class="galleryItem reveal"><img src="images/premioo.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></div>
+          <div class="galleryItem reveal"><img src="images/trabalhando.png" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:28px;"></div>
         </div>
       </div>
     </section>
 
-    <section class="section"><div class="container"><div class="testimonial reveal"><div class="stars">★★★★★</div><blockquote>“DEPOIMENTO DE PACIENTE AQUI.”</blockquote><p class="lead">Nome do paciente ou avaliação do Google aqui.</p></div></div></section>
+    <section class="section"><div class="container"><div class="testimonial reveal"><div class="stars">★★★★★</div><blockquote>“Atendimento excelente, ambiente acolhedor e profissionais extremamente atenciosos.”</blockquote><p class="lead"></p></div></div></section>
 
     <section id="contato" class="cta">
       <div class="container reveal">
         <h2>Agende sua avaliação odontológica.</h2>
         <p class="lead">Tire dúvidas, conheça os tratamentos e marque seu atendimento pelo WhatsApp.</p>
         <div class="actions" style="justify-content:center">
-          <a class="btn btnPrimary" href="https://wa.me/SEUNUMEROAQUI?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Chamar no WhatsApp</a>
+          <a class="btn btnPrimary" href="https://wa.me/5591981974741?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">Chamar no WhatsApp</a>
           <a class="btn btnOutline" href="#">Ver localização</a>
         </div>
-        <p style="margin-top:24px;color:rgba(255,255,255,.78)">ENDEREÇO DA CLÍNICA AQUI • TELEFONE AQUI • HORÁRIO AQUI</p>
+        <p style="margin-top:24px;color:rgba(255,255,255,.78)">CLÍNICA ODONTOLÓGICA Drª.MARIA DA CONCEIÇÃO • 91 98197-4741 • 08:00 a 18:30</p>
       </div>
     </section>
-  </main>
+  
+<section class="section soft">
+<div class="container">
+<div class="head reveal"><div class="label">Avaliações</div><h2>O que os pacientes dizem</h2><p class="lead">Avaliações reais do Google.</p></div>
+<div class="gallery">
+<div class="galleryItem reviewCard reveal"><img src="avaliacao/Screenshot_1.png" alt="Avaliação 1"></div>
+<div class="galleryItem reviewCard reveal"><img src="avaliacao/Screenshot_2.png" alt="Avaliação 2"></div>
+<div class="galleryItem reviewCard reveal"><img src="avaliacao/Screenshot_3.png" alt="Avaliação 3"></div>
+<div class="galleryItem reviewCard reveal"><img src="avaliacao/Screenshot_4.png" alt="Avaliação 4"></div>
+</div></div></section>
+</main>
 
-  <footer><div class="container"><strong>NOME DA CLÍNICA</strong><span>© 2026 • Clínica Odontológica • Todos os direitos reservados</span></div></footer>
-  <a class="whats" href="https://wa.me/SEUNUMEROAQUI?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">💬</a>
+  <footer><div class="container"><strong>CLÍNICA ODONTOLÓGICA Drª.MARIA DA CONCEIÇÃO</strong><span>© 2026 • Clínica Odontológica • Todos os direitos reservados</span></div></footer>
+  <a class="whats" href="https://wa.me/5591981974741?text=Olá,%20gostaria%20de%20agendar%20uma%20avaliação">💬</a>
 </body>
 </html>
